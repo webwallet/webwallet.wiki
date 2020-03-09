@@ -15,16 +15,22 @@ IOUs are modeled as JSON documents with three root properties: **hash** (for int
 
 ```json
 {
-  "hash": {...}, // value, ...
+  "hash": {
+    "value": "cryptographic-hash"
+  },
   "data": {
     "domain": "wallet.example.com",
     "source": "sender-address",
     "target": "receiver-address",
     "amount": "100",
     "symbol": "issuer-address",
-    ...
+    "...": "..."
   },
-  "meta": {...} // signatures, ...
+  "meta": {
+    "signatures": [{
+      "string": "digital-signature"
+    }]
+  }
 }
 ```
 
