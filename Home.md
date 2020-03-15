@@ -34,6 +34,9 @@ IOUs are modeled as JSON documents with three root properties: **hash** (for int
 }
 ```
 
-## Features
+## See also
+- [Design rationale](https://webwallet.gitbooks.io/design/content/)
+- [NPM packages](https://www.npmjs.com/~webwallet)
+- [Node.js server](https://github.com/webwallet/api)
 
 
